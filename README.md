@@ -43,7 +43,8 @@ todo-list-web/
 
 ## 📸 Preview
 
-<img width="800" alt="To Do List Preview" src="https://via.placeholder.com/800x400?text=To+Do+List+Preview">
+<img width="800" alt="To Do List Preview" src="<img width="1912" height="986" alt="image" src="https://github.com/user-attachments/assets/6c57e270-e529-449b-bbc3-71c6733b689b" />
+">
 
 *(You can replace this image with an actual screenshot of your project.)*
 
